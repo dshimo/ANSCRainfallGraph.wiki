@@ -8,5 +8,6 @@ Here's an example of pulling the precipitation over the past hour in inches:
 response = requests.get(url)
 rain_inches = float(response.json()['current_observation']['percip_1h_in']
 ```  
+Note that your URL is your specific query that you can/should build for your own purposes.
   
 And that's it. The requests are much easier to navigate compared to USGS's formatting
