@@ -1,4 +1,4 @@
-_// TODO__
+_// TODO_
 
 # apiworker.py -- the fetcher and database manager
 This file serves as a worker thread that fetches and retrieves data from the respective sources and uploads them to the SQLite database stored locally. For Discharge and Gage Height, this serves as a cache to save time and speed up display. For Rainfall, this can be used additionally as a history.  
