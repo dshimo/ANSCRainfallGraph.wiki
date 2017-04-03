@@ -1,4 +1,5 @@
 **GitHub Repo for Graphing USGS Data for ANSC**  
+Work done by David Shi and Sid Srikumar.
 
 **Group Members - Team 5**  
 Nick Dant | n.dant@utexas.edu  
